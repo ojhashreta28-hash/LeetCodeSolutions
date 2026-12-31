@@ -113,3 +113,23 @@ This repository is maintained automatically using **[CodeSync](https://studyit.i
 🌐 **Visit Studyit Platform:** [studyit.in](https://studyit.in)  
 📬 **Contact & Support:** [studyit.in/contact](https://studyit.in/contact)  
 💡 *Crafted with ❤️ by developers, for students and developers.*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0067-add-binary) |
+## String
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0067-add-binary) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0067-add-binary) |
+<!---LeetCode Topics End-->
