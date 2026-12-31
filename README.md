@@ -129,6 +129,7 @@ This repository is maintained automatically using **[CodeSync](https://studyit.i
 | ------- |
 | [0067-add-binary](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0067-add-binary) |
 | [0476-number-complement](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0476-number-complement) |
+| [1009-complement-of-base-10-integer](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/1009-complement-of-base-10-integer) |
 ## Simulation
 |  |
 | ------- |
