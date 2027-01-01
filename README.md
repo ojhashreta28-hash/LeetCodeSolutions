@@ -134,4 +134,24 @@ This repository is maintained automatically using **[CodeSync](https://studyit.i
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0067-add-binary) |
+## Array
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
