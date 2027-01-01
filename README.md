@@ -137,6 +137,7 @@ This repository is maintained automatically using **[CodeSync](https://studyit.i
 ## Array
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
 ## Hash Table
 |  |
@@ -154,4 +155,8 @@ This repository is maintained automatically using **[CodeSync](https://studyit.i
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0229-majority-element-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/ojhashreta28-hash/LeetCodeSolutions/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
